@@ -8,6 +8,8 @@ from models import storage
 import os
 
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.register_blueprint(app_views)
 
